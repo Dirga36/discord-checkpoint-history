@@ -2,14 +2,14 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://astro-paper.pages.dev/",
-    title: "AstroPaper",
-    description: "A minimal, responsive and SEO-friendly Astro blog theme.",
-    author: "Sat Naing",
-    profile: "https://satna.ing",
+    url: "https://dirge-discord-checkpoint-history.netlify.app/",
+    title: "Discord Checkpoint History",
+    description: "My personal Discord Checkpoint History.",
+    author: "Dirge",
+    profile: "https://fuad-husnan-portfolio.vercel.app/",
     ogImage: "default-og.jpg",
     lang: "en",
-    timezone: "Asia/Bangkok",
+    timezone: "Asia/Jakarta",
     dir: "ltr",
   },
   posts: {
@@ -19,20 +19,20 @@ export default defineAstroPaperConfig({
   features: {
     lightAndDarkMode: true,
     dynamicOgImage: true,
-    showArchives: true,
+    showArchives: false,
     showBackButton: true,
     editPost: {
       enabled: true,
-      url: "https://github.com/satnaing/astro-paper/edit/main/",
+      url: "https://github.com/Dirga36/discord-checkpoint-history/edit/main/",
     },
     search: "pagefind",
     toc: true,
   },
   socials: [
-    { name: "github",   url: "https://github.com/satnaing/astro-paper" },
-    { name: "x",        url: "https://x.com/username" },
-    { name: "linkedin", url: "https://www.linkedin.com/in/username/" },
-    { name: "mail",     url: "mailto:yourmail@gmail.com" },
+    { name: "github",   url: "https://github.com/Dirga36/astro-paper" },
+    { name: "x",        url: "https://x.com/@FuadH369" },
+    { name: "linkedin", url: "https://www.linkedin.com/in/fuad-husnan-10481a30b" },
+    { name: "mail",     url: "mailto:fuaddabbad@gmail.com@gmail.com" },
   ],
   shareLinks: [
     { name: "whatsapp", url: "https://wa.me/?text=" },
