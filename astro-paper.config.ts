@@ -2,11 +2,11 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://dirge-discord-checkpoint-history.netlify.app/",
+    url: "https://dirge-discord-checkpoint-history.netlify.app",
     title: "Discord Checkpoint History",
     description: "My personal Discord Checkpoint History.",
     author: "Dirge",
-    profile: "https://fuad-husnan-portfolio.vercel.app/",
+    profile: "https://fuad-husnan-portfolio.vercel.app",
     ogImage: "default-og.jpg",
     lang: "en",
     timezone: "Asia/Jakarta",
@@ -29,10 +29,8 @@ export default defineAstroPaperConfig({
     toc: true,
   },
   socials: [
-    { name: "github",   url: "https://github.com/Dirga36/astro-paper" },
     { name: "x",        url: "https://x.com/@FuadH369" },
-    { name: "linkedin", url: "https://www.linkedin.com/in/fuad-husnan-10481a30b" },
-    { name: "mail",     url: "mailto:fuaddabbad@gmail.com@gmail.com" },
+    { name: "github",   url: "https://github.com/Dirga36/astro-paper" },
   ],
   shareLinks: [
     { name: "whatsapp", url: "https://wa.me/?text=" },

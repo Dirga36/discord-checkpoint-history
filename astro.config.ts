@@ -76,6 +76,15 @@ export default defineConfig({
       styles: ["normal", "italic"],
       formats: ["woff", "ttf"],
     },
+    {
+      name: "Barrio",
+      cssVariable: "--font-barrio",
+      provider: fontProviders.google(),
+      fallbacks: ["monospace"],
+      weights: [300, 400, 500, 600, 700],
+      styles: ["normal", "italic"],
+      formats: ["woff", "ttf"], // keep this, the OG image routes need a TrueType file
+    },
   ],
   env: {
     schema: {
