@@ -30,7 +30,7 @@ export default defineAstroPaperConfig({
   },
   socials: [
     { name: "x",        url: "https://x.com/@FuadH369" },
-    { name: "github",   url: "https://github.com/Dirga36/astro-paper" },
+    { name: "github",   url: "https://github.com/Dirga36" },
   ],
   shareLinks: [
     { name: "whatsapp", url: "https://wa.me/?text=" },
