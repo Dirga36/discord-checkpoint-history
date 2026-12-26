@@ -22,16 +22,14 @@ import {
 } from "./src/utils/rehypeInlineToc";
 import config from "./astro-paper.config";
 
+import react from "@astrojs/react";
+
 export default defineConfig({
   site: config.site.url,
-  integrations: [
-    mdx(),
-    sitemap({
-      filter: page =>
-        config.features?.showArchives !== false || !/\/archives\/?$/.test(page),
-    }),
-    inlineTocDeprecation(),
-  ],
+  integrations: [mdx(), sitemap({
+    filter: page =>
+      config.features?.showArchives !== false || !/\/archives\/?$/.test(page),
+  }), inlineTocDeprecation(), react()],
   i18n: {
     locales: ["en"],
     defaultLocale: "en",
