@@ -81,7 +81,7 @@ export default defineConfig({
       cssVariable: "--font-barrio",
       provider: fontProviders.google(),
       fallbacks: ["monospace"],
-      weights: [300, 400, 500, 600, 700],
+      weights: [400],
       styles: ["normal", "italic"],
       formats: ["woff", "ttf"], // keep this, the OG image routes need a TrueType file
     },
